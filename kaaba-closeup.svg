@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Architectural illustration of the Kaaba draped in black Kiswah with gold calligraphy band">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E0DA"/>
+      <stop offset="55%" stop-color="#F1EAD9"/>
+      <stop offset="100%" stop-color="#DFD3BE"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="100%" stop-color="#D8CCB7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- Background Haram Colonnade -->
+  <rect x="0" y="290" width="1200" height="270" fill="#E6DDCC"/>
+  <rect x="0" y="280" width="1200" height="16" fill="#C5A66A"/>
+  <g fill="#4F665B" opacity="0.28">
+    <path d="M40 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+    <path d="M190 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+    <path d="M340 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+    <path d="M750 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+    <path d="M900 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+    <path d="M1050 560 V385 a55 55 0 0 1 110 0 V560 Z"/>
+  </g>
+
+  <!-- Marble courtyard -->
+  <rect x="0" y="555" width="1200" height="345" fill="url(#floor)"/>
+  <ellipse cx="600" cy="695" rx="460" ry="120" fill="none" stroke="#C8B799" stroke-width="2"/>
+  <ellipse cx="600" cy="695" rx="340" ry="85" fill="none" stroke="#C8B799" stroke-width="2"/>
+
+  <!-- Kaaba Centerpiece -->
+  <g transform="translate(415, 225)">
+    <polygon points="-40,390 365,390 420,440 15,440" fill="#A6977E" opacity="0.32"/>
+    <!-- Front-left wall -->
+    <polygon points="0,42 225,0 225,382 0,408" fill="#151716"/>
+    <!-- Right wall -->
+    <polygon points="225,0 355,44 355,398 225,382" fill="#232624"/>
+    <!-- Marble base -->
+    <polygon points="-6,400 225,375 225,392 -6,418" fill="#E9DFCE"/>
+    <polygon points="225,375 362,390 362,406 225,392" fill="#D5C8B2"/>
+    <!-- Gold Hizam Band -->
+    <polygon points="0,115 225,78 225,112 0,148" fill="#C79E4C"/>
+    <polygon points="225,78 355,115 355,146 225,112" fill="#A98238"/>
+    <!-- Subtle calligraphic geometric motif lines on Hizam -->
+    <line x1="18" y1="130" x2="205" y2="99" stroke="#F4DFAA" stroke-width="3" stroke-dasharray="14 8"/>
+    <line x1="242" y1="99" x2="338" y2="126" stroke="#F4DFAA" stroke-width="3" stroke-dasharray="14 8"/>
+    <!-- Medallion ornaments -->
+    <ellipse cx="75" cy="215" rx="18" ry="22" fill="none" stroke="#C79E4C" stroke-width="3"/>
+    <ellipse cx="155" cy="202" rx="18" ry="22" fill="none" stroke="#C79E4C" stroke-width="3"/>
+    <!-- Golden Door -->
+    <polygon points="262,210 310,222 310,378 262,373" fill="#C79E4C"/>
+    <polygon points="270,222 302,230 302,370 270,366" fill="#E6C77E"/>
+    <!-- Hijr Ismail -->
+    <path d="M-85,375 C-112,320 -45,280 5,305" fill="none" stroke="#E8DEC9" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>

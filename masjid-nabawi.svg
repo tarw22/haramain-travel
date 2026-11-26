@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Architectural illustration of Masjid Nabawi with the Green Dome and courtyard shading umbrellas">
+  <defs>
+    <linearGradient id="morningSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE7DF"/>
+      <stop offset="65%" stop-color="#F6EFE0"/>
+      <stop offset="100%" stop-color="#EBD9B7"/>
+    </linearGradient>
+    <linearGradient id="domeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3F6E57"/>
+      <stop offset="100%" stop-color="#224434"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#morningSky)"/>
+
+  <!-- Minarets -->
+  <g fill="#F4EDE0" stroke="#B69F74" stroke-width="1.5">
+    <rect x="215" y="120" width="34" height="390"/>
+    <rect x="208" y="235" width="48" height="12" rx="3" fill="#C8A45D"/>
+    <path d="M217 120 L232 58 L247 120 Z" fill="#C8A45D"/>
+
+    <rect x="950" y="135" width="34" height="375"/>
+    <rect x="943" y="245" width="48" height="12" rx="3" fill="#C8A45D"/>
+    <path d="M952 135 L967 74 L982 135 Z" fill="#C8A45D"/>
+  </g>
+
+  <!-- Iconic Green Dome -->
+  <g transform="translate(600, 295)">
+    <rect x="-95" y="65" width="190" height="80" fill="#EFE6D5"/>
+    <path d="M-85,68 C-85,-35 85,-35 85,68 Z" fill="url(#domeGrad)"/>
+    <line x1="0" y1="-10" x2="0" y2="-45" stroke="#C8A45D" stroke-width="5"/>
+    <circle cx="0" cy="-50" r="8" fill="#C8A45D"/>
+  </g>
+
+  <!-- Mosque Facade -->
+  <rect x="80" y="420" width="1040" height="150" fill="#F2EADF" stroke="#D5C8B1"/>
+  <rect x="80" y="410" width="1040" height="14" fill="#C8A45D"/>
+  <g fill="#4B6658" opacity="0.45">
+    <path d="M120 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M225 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M330 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M435 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M697 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M802 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M907 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+    <path d="M1012 570 V475 a34 34 0 0 1 68 0 V570 Z"/>
+  </g>
+  <path d="M555 570 V458 a45 45 0 0 1 90 0 V570 Z" fill="#C8A45D" opacity="0.65"/>
+
+  <!-- Marble Courtyard -->
+  <rect x="0" y="570" width="1200" height="330" fill="#EAE1D0"/>
+  <g stroke="#D6C8B0" stroke-width="1.5">
+    <line x1="0" y1="640" x2="1200" y2="640"/>
+    <line x1="0" y1="730" x2="1200" y2="730"/>
+    <line x1="0" y1="820" x2="1200" y2="820"/>
+  </g>
+
+  <!-- Signature Open Shading Umbrellas -->
+  <g>
+    <g transform="translate(220, 610)">
+      <rect x="-7" y="25" width="14" height="175" fill="#CFC2AB"/>
+      <polygon points="-135,28 0,-18 135,28 0,42" fill="#FAF6EE" stroke="#C8A45D" stroke-width="2"/>
+    </g>
+    <g transform="translate(600, 610)">
+      <rect x="-7" y="25" width="14" height="175" fill="#CFC2AB"/>
+      <polygon points="-145,28 0,-20 145,28 0,44" fill="#FAF6EE" stroke="#C8A45D" stroke-width="2"/>
+    </g>
+    <g transform="translate(980, 610)">
+      <rect x="-7" y="25" width="14" height="175" fill="#CFC2AB"/>
+      <polygon points="-135,28 0,-18 135,28 0,42" fill="#FAF6EE" stroke="#C8A45D" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
