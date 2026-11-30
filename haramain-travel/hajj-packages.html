@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hajj Packages (Sample) | HaramainTravel</title>
+  <meta name="description" content="Explore fictional sample Hajj packages including Hajj Khusus, Mujamalah/Furoda, and Guided Companion cohorts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="hajj">
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="demo-banner" role="note" data-i18n-html="demo_banner">
+    <strong>Academic UI/UX &amp; UAT Prototype:</strong> HaramainTravel is a fictional agency. Sample prices, schedules, hotels, and permits are illustrative only.
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="HaramainTravel Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20V11a7 7 0 0 1 14 0v9" />
+            <path d="M3 20h18" />
+            <path d="M12 7a2.5 2.5 0 1 0 2.2 3.7" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">HaramainTravel</span>
+          <span class="brand-tagline-mini" data-i18n-html="brand_sub">Hajj &amp; Umrah Sanctuary</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="umrah-packages.html" class="nav-link" data-i18n="nav_umrah">Umrah</a>
+        <a href="hajj-packages.html" class="nav-link is-active" aria-current="page" data-i18n="nav_hajj">Hajj</a>
+        <a href="packages.html" class="nav-link" data-i18n="nav_packages">Packages</a>
+        <a href="guide.html" class="nav-link" data-i18n="nav_guide">Travel Guide</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+        <a href="testimonials.html" class="nav-link" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm" data-i18n="nav_consult">Consult Now</a>
+        <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="bc_home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="bc_hajj">Hajj Packages</span>
+        </nav>
+        <h1 data-i18n="hajj_hero_title">Sample Hajj Packages</h1>
+        <p data-i18n="hajj_hero_sub">
+          Illustrative Hajj Khusus, Mujamalah/Furoda, and Guided Companion cohorts crafted around Manasik readiness, Masha’ir logistics, and medical care.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sample-notice" role="note">
+          <i data-lucide="info"></i>
+          <div data-i18n-html="hajj_notice">
+            <strong>Fictional Sample Data Notice:</strong> Real-world Hajj quotas, visas, and official permits are strictly regulated by national and Saudi authorities. All figures here are fictional samples for academic UI/UX and UAT demonstration.
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-controls">
+            <div class="filter-group">
+              <label for="filter-search" data-i18n="lbl_search">Search Hajj</label>
+              <input type="search" id="filter-search" class="form-control" placeholder="Khusus, Furoda, Arafah..." data-i18n-placeholder="ph_search" />
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-duration" data-i18n="lbl_duration">Duration</label>
+              <select id="filter-duration" class="form-control">
+                <option value="all" data-i18n="opt_dur_all">All Hajj Durations</option>
+                <option value="medium" data-i18n="opt_dur_med">21–24 Days</option>
+                <option value="long" data-i18n="opt_dur_long">25–35 Days</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-budget" data-i18n="lbl_budget">Sample Budget</label>
+              <select id="filter-budget" class="form-control">
+                <option value="all" data-i18n="opt_bud_all">Any Budget</option>
+                <option value="40-200" data-i18n="opt_bud_40_200">IDR 145M – 200M</option>
+                <option value="over-200" data-i18n="opt_bud_o200">Above IDR 200M</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-sort" data-i18n="lbl_sort">Sort By</label>
+              <select id="filter-sort" class="form-control">
+                <option value="recommended" data-i18n="opt_sort_rec">Recommended</option>
+                <option value="price-asc" data-i18n="opt_sort_pa">Price: Low to High</option>
+                <option value="price-desc" data-i18n="opt_sort_pd">Price: High to Low</option>
+                <option value="duration-asc" data-i18n="opt_sort_da">Shortest Duration</option>
+              </select>
+            </div>
+
+            <div>
+              <button type="button" id="filter-reset" class="btn btn--ghost" data-i18n="btn_reset_filters">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <span id="results-count">Loading sample Hajj packages...</span>
+          <a href="packages.html" style="color: var(--sage-dark); text-decoration: underline;" data-i18n-html="link_view_all_pkg">View All Packages (Umrah &amp; Hajj)</a>
+        </div>
+
+        <div class="grid grid-3" id="packages-catalog-grid" data-default-category="hajj"></div>
+      </div>
+    </section>
+
+    <section class="section section--parchment">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 data-i18n="hajj_cta_title">Preparing for the Journey of a Lifetime?</h2>
+            <p data-i18n="hajj_cta_desc">Review our Hajj preparation overview, required documents, and interactive checklist before submitting a sample consultation.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="guide.html" class="btn btn--gold" data-i18n="hajj_cta_btn1">View Hajj Guide</a>
+            <a href="contact.html" class="btn btn--outline-light" data-i18n="hajj_cta_btn2">Contact Advisor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">HaramainTravel</div>
+          <div class="footer-tagline" data-i18n="footer_tagline">“A Journey of Faith, A Journey of a Lifetime.”</div>
+          <p style="font-size: 0.88rem; color: rgba(250, 247, 242, 0.74);" data-i18n-html="footer_desc">
+            Fictional Hajj &amp; Umrah travel agency prototype crafted for academic UI/UX evaluation and User Acceptance Testing (UAT).
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_packages">Packages</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html" data-i18n="footer_link_all_pkg">All Packages</a></li>
+            <li><a href="umrah-packages.html" data-i18n="footer_link_umrah">Umrah Packages</a></li>
+            <li><a href="hajj-packages.html" data-i18n="footer_link_hajj">Hajj Packages</a></li>
+            <li><a href="package-detail.html?id=hajj-mabrur-khusus-25d" data-i18n="footer_link_detail">Package Details</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_explore">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="guide.html" data-i18n="footer_link_guide">Travel Guide</a></li>
+            <li><a href="gallery.html" data-i18n="footer_link_gallery">Gallery</a></li>
+            <li><a href="testimonials.html" data-i18n="footer_link_testi">Testimonials</a></li>
+            <li><a href="about.html" data-i18n="footer_link_about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_contact">Demo Contact</h4>
+          <ul class="footer-links">
+            <li data-i18n="footer_office">Jl. Kemang Raya No. 48 (Demo Office)</li>
+            <li><a href="mailto:hello@haramaintravel.example">hello@haramaintravel.example</a></li>
+            <li data-i18n-html="footer_phone_note"><a href="tel:+6285773887136">0857-7388-7136</a> (WhatsApp / Call)</li>
+            <li><a href="contact.html" data-i18n-html="footer_contact_form">Contact &amp; Consultation Form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n-html="footer_copy">&copy; 2026 HaramainTravel — Academic UI/UX &amp; UAT Prototype.</span>
+        <span data-i18n="footer_disclaimer">All sample prices, schedules, hotels, and permit details are fictional for demonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/packages.js"></script>
+</body>
+</html>

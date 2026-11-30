@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Consultation (Demo) | HaramainTravel</title>
+  <meta name="description" content="Demo consultation form and WhatsApp inquiry flow for the HaramainTravel UI/UX prototype." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="contact">
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="demo-banner" role="note" data-i18n-html="demo_banner_contact">
+    <strong>Academic UI/UX &amp; UAT Prototype:</strong> This contact form and WhatsApp button are demo-only. No real messages or bookings are transmitted.
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="HaramainTravel Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20V11a7 7 0 0 1 14 0v9" />
+            <path d="M3 20h18" />
+            <path d="M12 7a2.5 2.5 0 1 0 2.2 3.7" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">HaramainTravel</span>
+          <span class="brand-tagline-mini" data-i18n-html="brand_sub">Hajj &amp; Umrah Sanctuary</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="umrah-packages.html" class="nav-link" data-i18n="nav_umrah">Umrah</a>
+        <a href="hajj-packages.html" class="nav-link" data-i18n="nav_hajj">Hajj</a>
+        <a href="packages.html" class="nav-link" data-i18n="nav_packages">Packages</a>
+        <a href="guide.html" class="nav-link" data-i18n="nav_guide">Travel Guide</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+        <a href="testimonials.html" class="nav-link" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="contact.html" class="nav-link is-active" aria-current="page" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm" data-i18n="nav_consult">Consult Now</a>
+        <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="bc_home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="bc_contact">Contact Us</span>
+        </nav>
+        <h1 data-i18n-html="contact_hero_title">Consultation &amp; Contact (Demo)</h1>
+        <p data-i18n="contact_hero_sub">
+          Test our validated inquiry form or preview the demo WhatsApp consultation flow for academic UI/UX and UAT evaluation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sample-notice" role="note">
+          <i data-lucide="info"></i>
+          <div data-i18n-html="contact_notice">
+            <strong>Prototype Notice:</strong> Package prices, office details, and the consultation form below are part of an academic UI/UX &amp; UAT prototype. Submitting the form validates your input client-side only without storing data in a backend.
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div style="display: grid; gap: 1.5rem;">
+            <div class="detail-card" style="margin-bottom: 0;">
+              <span class="badge badge--demo" style="margin-bottom: 0.75rem;" data-i18n="contact_card_badge">Contact Information</span>
+              <h2 data-i18n="contact_card_title">Get in Touch</h2>
+              <p style="margin-bottom: 1.25rem;" data-i18n="contact_card_sub">
+                Need to inspect a sample package or discuss accessibility and family group preferences in this UAT prototype?
+              </p>
+
+              <div class="package-meta" style="margin-bottom: 1.5rem;">
+                <div class="package-meta-item">
+                  <i data-lucide="map-pin"></i>
+                  <span data-i18n-html="contact_office_lbl"><strong>Demo Office:</strong> Jl. Kemang Raya No. 48, South Jakarta (Placeholder)</span>
+                </div>
+                <div class="package-meta-item">
+                  <i data-lucide="phone"></i>
+                  <span data-i18n-html="contact_wa_lbl"><strong>WhatsApp / Contact:</strong> <a href="tel:+6285773887136" style="text-decoration: underline;">0857-7388-7136</a> (+62 857-7388-7136)</span>
+                </div>
+                <div class="package-meta-item">
+                  <i data-lucide="mail"></i>
+                  <span data-i18n-html="contact_email_lbl"><strong>Demo Email:</strong> hello@haramaintravel.example</span>
+                </div>
+                <div class="package-meta-item">
+                  <i data-lucide="clock"></i>
+                  <span data-i18n-html="contact_hours_lbl"><strong>Sample Hours:</strong> Mon–Sat, 09:00 – 17:00 WIB</span>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn--primary btn--block" data-wa-demo data-package="General Pilgrimage Inquiry">
+                <i data-lucide="message-circle"></i>
+                <span data-i18n="contact_wa_btn">WhatsApp Consultation (0857-7388-7136)</span>
+              </button>
+            </div>
+
+            <div class="detail-card" style="margin-bottom: 0; background-color: var(--bg-sage-tint);">
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.5rem;" data-i18n="contact_uat_t">UAT Testing Tip</h3>
+              <p style="font-size: 0.92rem;" data-i18n="contact_uat_d">
+                Try submitting the form empty or with an invalid email/phone number to test accessible inline error states, then submit valid details to verify the simulated confirmation screen.
+              </p>
+            </div>
+          </div>
+
+          <div class="detail-card" style="margin-bottom: 0;">
+            <h2 style="margin-bottom: 0.4rem;" data-i18n="form_title">Pilgrimage Consultation Form</h2>
+            <p style="font-size: 0.92rem; margin-bottom: 1.5rem;" data-i18n-html="form_req_note">
+              Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required for form validation testing.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="fullName" data-i18n="form_lbl_name">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" class="form-control" placeholder="e.g., Muhammad Farhan" data-i18n-placeholder="form_ph_name" aria-describedby="error-fullName" required />
+                  <span class="form-error" id="error-fullName" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="email" data-i18n="form_lbl_email">Email Address *</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" data-i18n-placeholder="form_ph_email" aria-describedby="error-email" required />
+                  <span class="form-error" id="error-email" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="phone" data-i18n="form_lbl_phone">WhatsApp / Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="e.g., 0857-7388-7136" aria-describedby="error-phone" required />
+                  <span class="form-error" id="error-phone" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="packageInterest" data-i18n="form_lbl_pkg">Sample Package Interest *</label>
+                  <select id="packageInterest" name="packageInterest" class="form-control" aria-describedby="error-packageInterest" required>
+                    <option value="" data-i18n="form_opt_default">Select a sample package...</option>
+                    <option value="umrah-serenity-9d">Umrah Serenity 9 Days / Hari (Sample)</option>
+                    <option value="umrah-harmony-12d">Umrah Harmony 12 Days / Hari + Thaif (Sample)</option>
+                    <option value="umrah-ramadan-14d">Umrah Early Ramadan 14 Days / Hari (Sample)</option>
+                    <option value="hajj-mabrur-khusus-25d">Hajj / Haji Khusus Al-Mabrur 25 Days (Sample)</option>
+                    <option value="hajj-furoda-21d">Hajj / Haji Mujamalah Furoda 21 Days (Sample)</option>
+                    <option value="hajj-companion-35d">Hajj / Haji Guided Companion 35 Days (Sample)</option>
+                    <option value="general-guidance" data-i18n="form_opt_general">General Manasik / Travel Guidance</option>
+                  </select>
+                  <span class="form-error" id="error-packageInterest" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="departurePlan" data-i18n="form_lbl_window">Preferred Window (Optional)</label>
+                  <input type="text" id="departurePlan" name="departurePlan" class="form-control" placeholder="e.g., November 2026 / 2 Adults" data-i18n-placeholder="form_ph_window" />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="message" data-i18n="form_lbl_msg">Questions or Consultation Notes *</label>
+                  <textarea id="message" name="message" rows="4" class="form-control" placeholder="Share your preferred duration, senior/family needs, or questions..." data-i18n-placeholder="form_ph_msg" aria-describedby="error-message" required></textarea>
+                  <span class="form-error" id="error-message" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label style="display: flex; align-items: flex-start; gap: 0.65rem; font-size: 0.88rem; color: var(--text-secondary); cursor: pointer;">
+                    <input type="checkbox" id="consent" name="consent" style="margin-top: 0.25rem; accent-color: var(--sage-primary); width: 17px; height: 17px;" aria-describedby="error-consent" />
+                    <span data-i18n-html="form_consent">I understand this is a fictional academic UI/UX &amp; UAT prototype and no real agency inquiry or booking is sent. *</span>
+                  </label>
+                  <span class="form-error" id="error-consent" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full" style="margin-top: 0.35rem;">
+                  <button type="submit" class="btn btn--primary btn--lg btn--block">
+                    <i data-lucide="send"></i>
+                    <span data-i18n="form_submit">Submit Demo Inquiry</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <div class="form-success-box" id="form-success" role="status" aria-live="polite">
+              <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.5rem;">
+                <i data-lucide="check-circle-2"></i>
+                <h3 style="margin: 0;" data-i18n="form_ok_title">Demo Form Validated Successfully</h3>
+              </div>
+              <p style="color: var(--success-text); margin-bottom: 1rem;" data-i18n-html="form_ok_desc">
+                Thank you for testing the HaramainTravel consultation workflow. Because this is an academic UI/UX prototype without a backend, <strong>no real message or registration has been transmitted to an actual agency</strong>.
+              </p>
+              <div id="form-success-summary" style="background: rgba(255,255,255,0.75); border-radius: var(--radius-sm); padding: 0.9rem; font-size: 0.88rem; margin-bottom: 1.15rem; color: var(--text-primary);"></div>
+              <button type="button" id="new-inquiry-btn" class="btn btn--outline" data-i18n="form_ok_again">Submit Another Demo Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">HaramainTravel</div>
+          <div class="footer-tagline" data-i18n="footer_tagline">“A Journey of Faith, A Journey of a Lifetime.”</div>
+          <p style="font-size: 0.88rem; color: rgba(250, 247, 242, 0.74);" data-i18n-html="footer_desc">
+            Fictional Hajj &amp; Umrah travel agency prototype crafted for academic UI/UX evaluation and User Acceptance Testing (UAT).
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_packages">Packages</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html" data-i18n="footer_link_all_pkg">All Packages</a></li>
+            <li><a href="umrah-packages.html" data-i18n="footer_link_umrah">Umrah Packages</a></li>
+            <li><a href="hajj-packages.html" data-i18n="footer_link_hajj">Hajj Packages</a></li>
+            <li><a href="package-detail.html?id=umrah-serenity-9d" data-i18n="footer_link_detail">Package Details</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_explore">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="guide.html" data-i18n="footer_link_guide">Travel Guide</a></li>
+            <li><a href="gallery.html" data-i18n="footer_link_gallery">Gallery</a></li>
+            <li><a href="testimonials.html" data-i18n="footer_link_testi">Testimonials</a></li>
+            <li><a href="about.html" data-i18n="footer_link_about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_contact">Demo Contact</h4>
+          <ul class="footer-links">
+            <li data-i18n="footer_office">Jl. Kemang Raya No. 48 (Demo Office)</li>
+            <li><a href="mailto:hello@haramaintravel.example">hello@haramaintravel.example</a></li>
+            <li data-i18n-html="footer_phone_note"><a href="tel:+6285773887136">0857-7388-7136</a> (WhatsApp / Call)</li>
+            <li><a href="contact.html" data-i18n-html="footer_contact_form">Contact &amp; Consultation Form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n-html="footer_copy">&copy; 2026 HaramainTravel — Academic UI/UX &amp; UAT Prototype.</span>
+        <span data-i18n="footer_disclaimer">All sample prices, schedules, hotels, and permit details are fictional for demonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

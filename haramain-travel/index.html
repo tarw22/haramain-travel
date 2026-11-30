@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HaramainTravel — A Journey of Faith, A Journey of a Lifetime</title>
+  <meta name="description" content="HaramainTravel is a fictional Hajj and Umrah travel agency prototype created for academic UI/UX and User Acceptance Testing (UAT)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="home">
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="demo-banner" role="note" data-i18n-html="demo_banner">
+    <strong>Academic UI/UX &amp; UAT Prototype:</strong> HaramainTravel is a fictional agency. Sample prices, schedules, hotels, and permits are illustrative only.
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="HaramainTravel Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20V11a7 7 0 0 1 14 0v9" />
+            <path d="M3 20h18" />
+            <path d="M12 7a2.5 2.5 0 1 0 2.2 3.7" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">HaramainTravel</span>
+          <span class="brand-tagline-mini" data-i18n-html="brand_sub">Hajj &amp; Umrah Sanctuary</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active" aria-current="page" data-i18n="nav_home">Home</a>
+        <a href="umrah-packages.html" class="nav-link" data-i18n="nav_umrah">Umrah</a>
+        <a href="hajj-packages.html" class="nav-link" data-i18n="nav_hajj">Hajj</a>
+        <a href="packages.html" class="nav-link" data-i18n="nav_packages">Packages</a>
+        <a href="guide.html" class="nav-link" data-i18n="nav_guide">Travel Guide</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+        <a href="testimonials.html" class="nav-link" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm" data-i18n="nav_consult">Consult Now</a>
+        <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <img src="assets/images/hero-haram.svg" alt="Peaceful twilight view of Masjid al-Haram and the Kaaba" class="hero-bg" />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <i data-lucide="sparkles"></i>
+          <span data-i18n="hero_badge">A Journey of Faith, A Journey of a Lifetime</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n-html="hero_title">Serene, Guided Hajj &amp; Umrah Journeys Crafted with Care</h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Experience a peaceful pilgrimage from pre-departure Manasik preparation to the courtyards of Makkah and Madinah, guided by attentive spiritual companions and clear hospitality.
+        </p>
+
+        <div class="hero-cta">
+          <a href="packages.html" class="btn btn--gold btn--lg">
+            <span data-i18n="hero_cta_explore">Explore Packages</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="guide.html" class="btn btn--outline-light btn--lg">
+            <i data-lucide="book-open"></i>
+            <span data-i18n="hero_cta_guide">Read Travel Guide</span>
+          </a>
+        </div>
+
+        <div class="hero-trust-row">
+          <div class="hero-stat">
+            <strong data-i18n="hero_stat_1_val">6 Sample</strong>
+            <span data-i18n-html="hero_stat_1_lbl">Curated Umrah &amp; Hajj Programs</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-i18n="hero_stat_2_val">Sunnah-Led</strong>
+            <span data-i18n-html="hero_stat_2_lbl">Structured Manasik &amp; Mutawif Guidance</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-i18n="hero_stat_3_val">UAT Ready</strong>
+            <span data-i18n="hero_stat_3_lbl">Transparent Academic Sample Data</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="why_eyebrow">Why Choose HaramainTravel</span>
+          <h2 class="section-title" data-i18n-html="why_title">Designed for Spiritual Focus &amp; Peace of Mind</h2>
+          <p class="section-subtitle" data-i18n="why_subtitle">
+            Every touchpoint is thoughtfully organized so pilgrims can devote their energy to prayer, reflection, and meaningful moments in the Two Holy Cities.
+          </p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="book-heart"></i></div>
+            <h3 data-i18n="why_1_title">Sunnah-Guided Manasik</h3>
+            <p data-i18n="why_1_desc">Pre-departure seminars and step-by-step Mutawif companionship rooted in authentic Islamic jurisprudence.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="hotel"></i></div>
+            <h3 data-i18n="why_2_title">Courtyard Proximity</h3>
+            <p data-i18n="why_2_desc">Sample accommodations thoughtfully selected for comfortable walking access to Masjid al-Haram and Masjid Nabawi.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+            <h3 data-i18n-html="why_3_title">Clear Documentation</h3>
+            <p data-i18n="why_3_desc">Transparent sample itineraries, explicit inclusions and exclusions, and structured checklist guidance.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon"><i data-lucide="heart-handshake"></i></div>
+            <h3 data-i18n-html="why_4_title">Attentive Elder Care</h3>
+            <p data-i18n="why_4_desc">Balanced group pacing, wireless audio guides, and supportive coordinators mindful of senior pilgrims.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--parchment" id="featured-umrah">
+      <div class="container">
+        <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; max-width: none; gap: 1rem;">
+          <div style="max-width: 640px;">
+            <span class="eyebrow" data-i18n="home_umrah_eyebrow">Featured Umrah Programs</span>
+            <h2 class="section-title" data-i18n="home_umrah_title">Sample Umrah Packages</h2>
+            <p class="section-subtitle" data-i18n="home_umrah_sub">
+              Peaceful 9 to 14-day sample itineraries crafted for families, professionals, and seasonal Ramadan devotion.
+            </p>
+          </div>
+          <a href="umrah-packages.html" class="btn btn--outline">
+            <span data-i18n="home_umrah_btn">View All Umrah Packages</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="sample-notice" role="note">
+          <i data-lucide="info"></i>
+          <div data-i18n-html="sample_notice_home">
+            <strong>Fictional Sample Data Notice:</strong> All IDR prices, departure dates, hotel names, and flight arrangements below are simulated placeholders for academic UI/UX and UAT evaluation—not verified commercial offers.
+          </div>
+        </div>
+
+        <div class="grid grid-3" id="featured-umrah-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured-hajj">
+      <div class="container">
+        <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; max-width: none; gap: 1rem;">
+          <div style="max-width: 640px;">
+            <span class="eyebrow" data-i18n="home_hajj_eyebrow">Featured Hajj Programs</span>
+            <h2 class="section-title" data-i18n="home_hajj_title">Sample Hajj Packages</h2>
+            <p class="section-subtitle" data-i18n="home_hajj_sub">
+              Structured 21 to 35-day sample Hajj cohorts covering intensive Manasik training, Masha’ir logistics, and dedicated spiritual scholars.
+            </p>
+          </div>
+          <a href="hajj-packages.html" class="btn btn--outline">
+            <span data-i18n="home_hajj_btn">View All Hajj Packages</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-3" id="featured-hajj-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--sage">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="proc_eyebrow">How Your Journey Unfolds</span>
+          <h2 class="section-title" data-i18n-html="proc_title">A Calm, Step-by-Step Pilgrimage Process</h2>
+          <p class="section-subtitle" data-i18n="proc_subtitle">
+            From your initial consultation to returning home with a grateful heart, every stage is guided with clarity.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="process-number">1</span>
+            <h3 data-i18n-html="proc_1_title">Consultation &amp; Plan</h3>
+            <p data-i18n="proc_1_desc">Explore sample Umrah or Hajj programs, compare durations, and discuss family or senior needs with an advisor.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">2</span>
+            <h3 data-i18n-html="proc_2_title">Documents &amp; Prep</h3>
+            <p data-i18n="proc_2_desc">Organize passport validity, health certificates, and travel essentials using our interactive checklist.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">3</span>
+            <h3 data-i18n-html="proc_3_title">Manasik &amp; Orientation</h3>
+            <p data-i18n="proc_3_desc">Attend guided practical Manasik sessions covering Ihram, Tawaf, Sa’i, and etiquette in the Haramain.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">4</span>
+            <h3 data-i18n-html="proc_4_title">Worship &amp; Safe Return</h3>
+            <p data-i18n="proc_4_desc">Journey peacefully alongside our Mutawif and medical team through Makkah, Madinah, and return home.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; max-width: none; gap: 1rem;">
+          <div style="max-width: 640px;">
+            <span class="eyebrow" data-i18n="home_testi_eyebrow">Pilgrim Reflections (Sample)</span>
+            <h2 class="section-title" data-i18n-html="home_testi_title">Stories of Peace &amp; Gratitude</h2>
+            <p class="section-subtitle" data-i18n="home_testi_sub">
+              Sample pilgrim stories illustrating the supportive service standards designed into the HaramainTravel experience.
+            </p>
+          </div>
+          <a href="testimonials.html" class="btn btn--outline">
+            <span data-i18n="home_testi_btn">Read All Testimonials</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-quote" data-i18n="t1_q">
+              “The pre-departure Manasik clarity and unhurried hotel proximity made it effortless for my elderly parents to focus fully on prayer in Masjid Nabawi.”
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-author-info">
+                <div class="testimonial-avatar">AR</div>
+                <div>
+                  <div class="testimonial-name" data-i18n-html="t1_n">Ahmad &amp; Rahma (Sample)</div>
+                  <div class="testimonial-meta" data-i18n-html="t1_m">Umrah Harmony 12D &middot; Jakarta</div>
+                </div>
+              </div>
+              <span class="badge badge--sage" data-i18n="t_badge_umrah">Umrah</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-quote" data-i18n="t2_q">
+              “Having a structured itinerary and calm Mutawif guidance during Tawaf and Sa’i removed all confusion during our first pilgrimage.”
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-author-info">
+                <div class="testimonial-avatar">NH</div>
+                <div>
+                  <div class="testimonial-name" data-i18n="t2_n">Nadia Hakim (Sample)</div>
+                  <div class="testimonial-meta" data-i18n-html="t2_m">Umrah Serenity 9D &middot; Bandung</div>
+                </div>
+              </div>
+              <span class="badge badge--sage" data-i18n="t_badge_umrah">Umrah</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-quote" data-i18n="t3_q">
+              “During the days of Arafah and Mina, clear communication and attentive medical support kept our entire group serene and well-cared for.”
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-author-info">
+                <div class="testimonial-avatar">FS</div>
+                <div>
+                  <div class="testimonial-name" data-i18n="t3_n">Fauzan Santoso (Sample)</div>
+                  <div class="testimonial-meta" data-i18n-html="t3_m">Hajj Khusus 25D &middot; Surabaya</div>
+                </div>
+              </div>
+              <span class="badge badge--gold" data-i18n="t_badge_hajj">Hajj</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--parchment" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="faq_eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title" data-i18n="faq_title">Clarity Before You Depart</h2>
+          <p class="section-subtitle" data-i18n="faq_subtitle">
+            Common questions about sample Umrah and Hajj itineraries, document preparation, and prototype scope.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span data-i18n="faq_1_q">Are the prices, hotels, and schedules on HaramainTravel real commercial offers?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-panel" data-i18n="faq_1_a">
+              No. HaramainTravel is a fictional brand created for an academic UI/UX and User Acceptance Testing (UAT) project. All IDR prices, departure dates, hotel arrangements, flights, and permit descriptions are illustrative sample data.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_2_q">What documents are typically prepared before an Umrah or Hajj journey?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-panel" data-i18n-html="faq_2_a">
+              Pilgrims generally prepare a valid passport (at least 6–8 months validity remaining), recent passport-sized photos, required vaccination records (such as meningitis), and identity/family relationship documents. Visit our <a href="guide.html" style="text-decoration: underline; color: var(--sage-dark);">Travel Guide</a> for an interactive preparation checklist.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_3_q">How do I compare Umrah and Hajj sample packages?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-panel" data-i18n-html="faq_3_a">
+              You can filter packages by category, duration, and budget on the <a href="packages.html" style="text-decoration: underline; color: var(--sage-dark);">Packages page</a>, and click "View Details" on any card to inspect included/excluded facilities and the day-by-day sample itinerary.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq_4_q">Is pre-departure Manasik training included in the sample packages?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-panel" data-i18n="faq_4_a">
+              Yes, every sample Umrah and Hajj package highlights structured pre-departure Manasik sessions and Mutawif guidance on-site in Makkah and Madinah.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 data-i18n="home_cta_title">Ready to Plan Your Sacred Journey?</h2>
+            <p data-i18n="home_cta_desc">
+              Explore our interactive consultation form or preview the demo WhatsApp inquiry flow to test the HaramainTravel user experience.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <button type="button" class="btn btn--gold btn--lg" data-wa-demo data-package="General Umrah & Hajj Consultation">
+              <i data-lucide="message-circle"></i>
+              <span data-i18n="home_cta_wa">WhatsApp (0857-7388-7136)</span>
+            </button>
+            <a href="contact.html" class="btn btn--outline-light btn--lg">
+              <span data-i18n="home_cta_form">Open Contact Form</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">HaramainTravel</div>
+          <div class="footer-tagline" data-i18n="footer_tagline">“A Journey of Faith, A Journey of a Lifetime.”</div>
+          <p style="font-size: 0.88rem; color: rgba(250, 247, 242, 0.74);" data-i18n-html="footer_desc">
+            Fictional Hajj &amp; Umrah travel agency prototype crafted for academic UI/UX evaluation and User Acceptance Testing (UAT).
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_packages">Packages</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html" data-i18n="footer_link_all_pkg">All Packages</a></li>
+            <li><a href="umrah-packages.html" data-i18n="footer_link_umrah">Umrah Packages</a></li>
+            <li><a href="hajj-packages.html" data-i18n="footer_link_hajj">Hajj Packages</a></li>
+            <li><a href="package-detail.html?id=umrah-serenity-9d" data-i18n="footer_link_detail">Package Details</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_explore">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="guide.html" data-i18n="footer_link_guide">Travel Guide</a></li>
+            <li><a href="gallery.html" data-i18n="footer_link_gallery">Gallery</a></li>
+            <li><a href="testimonials.html" data-i18n="footer_link_testi">Testimonials</a></li>
+            <li><a href="about.html" data-i18n="footer_link_about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_contact">Demo Contact</h4>
+          <ul class="footer-links">
+            <li data-i18n="footer_office">Jl. Kemang Raya No. 48 (Demo Office)</li>
+            <li><a href="mailto:hello@haramaintravel.example">hello@haramaintravel.example</a></li>
+            <li data-i18n-html="footer_phone_note"><a href="tel:+6285773887136">0857-7388-7136</a> (WhatsApp / Call)</li>
+            <li><a href="contact.html" data-i18n-html="footer_contact_form">Contact &amp; Consultation Form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n-html="footer_copy">&copy; 2026 HaramainTravel — Academic UI/UX &amp; UAT Prototype.</span>
+        <span data-i18n="footer_disclaimer">All sample prices, schedules, hotels, and permit details are fictional for demonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/packages.js"></script>
+</body>
+</html>
